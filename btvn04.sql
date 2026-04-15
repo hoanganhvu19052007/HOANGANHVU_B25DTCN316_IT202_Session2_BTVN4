@@ -1,0 +1,12 @@
+CREATE DATABASE session2;
+
+USE session2;
+
+CREATE TABLE USERS (
+	user_id INT PRIMARY KEY,
+    user_name VARCHAR(255) NOT NULL,
+    phone INT NOT NULL
+);
+
+ALTER TABLE USERS 
+MODIFY phone VARCHAR (15) NOT NULL
